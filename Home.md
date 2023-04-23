@@ -11,8 +11,8 @@
 - [Agent-LLM](#agent-llm)
 
   - [[Quick Start|Quick Start]]
-  - [Development Environment Installation and Setup](#development-environment-installation-and-setup)
-  - [Configuration](#configuration)
+
+  - [[Configuration|Configuration]]
     - [Docker Setup (Recommended)](#docker-setup-recommended)
     - [Local Setup (Alternative)](#local-setup-alternative)
   - [API Endpoints](#api-endpoints)
