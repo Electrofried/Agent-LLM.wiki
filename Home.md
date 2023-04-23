@@ -10,7 +10,7 @@
 
 - [Agent-LLM](#agent-llm)
 
-  - [Quick Start](Quick Start)
+  - [[Quick Start|Quick Start]]
   - [Development Environment Installation and Setup](#development-environment-installation-and-setup)
   - [Configuration](#configuration)
     - [Docker Setup (Recommended)](#docker-setup-recommended)
