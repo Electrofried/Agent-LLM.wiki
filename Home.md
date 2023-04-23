@@ -9,9 +9,7 @@
 ## Table of Contents
 
 - [Agent-LLM](#agent-llm)
-  - [Table of Contents](#table-of-contents)
-  - [Key Features](#key-features)
-  - [Web Application Features](#web-application-features)
+
   - [Quick Start](#quick-start)
   - [Development Environment Installation and Setup](#development-environment-installation-and-setup)
   - [Configuration](#configuration)
